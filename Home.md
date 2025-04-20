@@ -11,3 +11,4 @@
 - [Схема базы данных](./Database-Schema)
 
 [Ivan Gorohov Task1](https://github.com/fpmi-tp2025/tpmp-gr9b-lab4-elite-barbarians/wiki/Ivan-Gorohov-Task1)
+[Shamyna Alexey Task1](https://github.com/fpmi-tp2025/tpmp-gr9b-lab4-elite-barbarians/wiki/Ivan-Gorohov-Task1)
